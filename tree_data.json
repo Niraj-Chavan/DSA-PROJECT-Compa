@@ -1,0 +1,286 @@
+{
+  "name": "DS_Actual_CP",
+  "type": "root",
+  "value": 100,
+  "description": "Main Project Root",
+  "children": [
+    {
+      "name": "Data Structures",
+      "type": "branch",
+      "value": 30,
+      "description": "Core data structure implementations",
+      "children": [
+        {
+          "name": "Linear DS",
+          "type": "branch",
+          "value": 15,
+          "description": "Linear data structures",
+          "children": [
+            {
+              "name": "Linked List",
+              "type": "leaf",
+              "value": 5,
+              "description": "Singly & Doubly linked lists",
+              "children": []
+            },
+            {
+              "name": "Stack",
+              "type": "leaf",
+              "value": 3,
+              "description": "LIFO implementation",
+              "children": []
+            },
+            {
+              "name": "Queue",
+              "type": "leaf",
+              "value": 3,
+              "description": "FIFO implementation",
+              "children": []
+            },
+            {
+              "name": "Dynamic Array",
+              "type": "leaf",
+              "value": 4,
+              "description": "Resizable array implementation",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Tree DS",
+          "type": "branch",
+          "value": 10,
+          "description": "Tree-based structures",
+          "children": [
+            {
+              "name": "Binary Search Tree",
+              "type": "leaf",
+              "value": 4,
+              "description": "BST with insert/delete/search",
+              "children": []
+            },
+            {
+              "name": "AVL Tree",
+              "type": "leaf",
+              "value": 3,
+              "description": "Self-balancing BST",
+              "children": []
+            },
+            {
+              "name": "Heap",
+              "type": "leaf",
+              "value": 3,
+              "description": "Min/Max heap implementation",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Graph DS",
+          "type": "branch",
+          "value": 5,
+          "description": "Graph data structures",
+          "children": [
+            {
+              "name": "Adjacency List",
+              "type": "leaf",
+              "value": 2,
+              "description": "List representation",
+              "children": []
+            },
+            {
+              "name": "Adjacency Matrix",
+              "type": "leaf",
+              "value": 2,
+              "description": "Matrix representation",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Algorithms",
+      "type": "branch",
+      "value": 35,
+      "description": "Algorithm implementations and analysis",
+      "children": [
+        {
+          "name": "Sorting",
+          "type": "branch",
+          "value": 15,
+          "description": "Sorting algorithms",
+          "children": [
+            {
+              "name": "Quick Sort",
+              "type": "leaf",
+              "value": 5,
+              "description": "Divide & conquer sorting",
+              "children": []
+            },
+            {
+              "name": "Merge Sort",
+              "type": "leaf",
+              "value": 5,
+              "description": "Stable sorting algorithm",
+              "children": []
+            },
+            {
+              "name": "Bubble Sort",
+              "type": "leaf",
+              "value": 2,
+              "description": "Simple comparison sort",
+              "children": []
+            },
+            {
+              "name": "Insertion Sort",
+              "type": "leaf",
+              "value": 2,
+              "description": "In-place sorting",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Searching",
+          "type": "branch",
+          "value": 10,
+          "description": "Search algorithms",
+          "children": [
+            {
+              "name": "Binary Search",
+              "type": "leaf",
+              "value": 5,
+              "description": "O(log n) search",
+              "children": []
+            },
+            {
+              "name": "DFS",
+              "type": "leaf",
+              "value": 5,
+              "description": "Depth-first search",
+              "children": []
+            },
+            {
+              "name": "BFS",
+              "type": "leaf",
+              "value": 5,
+              "description": "Breadth-first search",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Graph Algorithms",
+          "type": "branch",
+          "value": 10,
+          "description": "Graph traversal and analysis",
+          "children": [
+            {
+              "name": "Dijkstra",
+              "type": "leaf",
+              "value": 5,
+              "description": "Shortest path algorithm",
+              "children": []
+            },
+            {
+              "name": "Kruskal",
+              "type": "leaf",
+              "value": 5,
+              "description": "Minimum spanning tree",
+              "children": []
+            },
+            {
+              "name": "Prim",
+              "type": "leaf",
+              "value": 5,
+              "description": "MST algorithm",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Analysis",
+      "type": "branch",
+      "value": 20,
+      "description": "Performance analysis and metrics",
+      "children": [
+        {
+          "name": "Complexity",
+          "type": "branch",
+          "value": 10,
+          "description": "Time/Space complexity analysis",
+          "children": [
+            {
+              "name": "Time Complexity",
+              "type": "leaf",
+              "value": 5,
+              "description": "Big-O analysis",
+              "children": []
+            },
+            {
+              "name": "Space Complexity",
+              "type": "leaf",
+              "value": 5,
+              "description": "Memory usage analysis",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Metrics",
+          "type": "branch",
+          "value": 10,
+          "description": "Performance metrics",
+          "children": [
+            {
+              "name": "Runtime",
+              "type": "leaf",
+              "value": 5,
+              "description": "Execution time measurements",
+              "children": []
+            },
+            {
+              "name": "Memory",
+              "type": "leaf",
+              "value": 5,
+              "description": "Memory consumption tracking",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resources",
+      "type": "branch",
+      "value": 15,
+      "description": "Documentation and resources",
+      "children": [
+        {
+          "name": "Documentation",
+          "type": "leaf",
+          "value": 8,
+          "description": "Project documentation",
+          "children": []
+        },
+        {
+          "name": "Tests",
+          "type": "leaf",
+          "value": 5,
+          "description": "Test cases and coverage",
+          "children": []
+        },
+        {
+          "name": "Examples",
+          "type": "leaf",
+          "value": 2,
+          "description": "Usage examples",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

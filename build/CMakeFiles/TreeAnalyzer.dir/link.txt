@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/TreeAnalyzer.dir/src/main.cpp.o -o TreeAnalyzer  libTreeLib.a 

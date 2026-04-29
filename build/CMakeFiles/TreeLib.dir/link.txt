@@ -1,0 +1,2 @@
+/usr/bin/ar qc libTreeLib.a CMakeFiles/TreeLib.dir/src/AVLTree.cpp.o CMakeFiles/TreeLib.dir/src/RedBlackTree.cpp.o CMakeFiles/TreeLib.dir/src/BTree.cpp.o CMakeFiles/TreeLib.dir/src/BPlusTree.cpp.o CMakeFiles/TreeLib.dir/src/DatasetGenerator.cpp.o CMakeFiles/TreeLib.dir/src/MetricCollector.cpp.o CMakeFiles/TreeLib.dir/src/BenchmarkRunner.cpp.o CMakeFiles/TreeLib.dir/src/InteractiveRunner.cpp.o CMakeFiles/TreeLib.dir/src/Simulations.cpp.o
+/usr/bin/ranlib libTreeLib.a

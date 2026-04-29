@@ -1,0 +1,5 @@
+if(EXISTS "/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests[1]_tests.cmake")
+  include("/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests[1]_tests.cmake")
+else()
+  add_test(TreeTests_NOT_BUILT TreeTests_NOT_BUILT)
+endif()

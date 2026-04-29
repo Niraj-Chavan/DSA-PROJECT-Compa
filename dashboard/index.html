@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Data Structures Benchmark</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h1>ADS Benchmark</h1>
+        </div>
+        <div class="nav-item active" data-mode="avl">
+            <span>⚙️</span> AVL Tree
+        </div>
+        <div class="nav-item" data-mode="rb">
+            <span>🔴</span> Red-Black Tree
+        </div>
+        <div class="nav-item" data-mode="btree">
+            <span>🌳</span> B-Tree
+        </div>
+        <hr style="border-color: var(--border); margin: 10px 20px;">
+        <!-- Real World Simulations -->
+        <div class="nav-item" data-mode="database">
+            <span>🗄️</span> Database Index
+        </div>
+        <div class="nav-item" data-mode="expression">
+            <span>➕</span> Expression Tree
+        </div>
+        <div class="nav-item" data-mode="filesystem">
+            <span>📁</span> File System
+        </div>
+        <div class="nav-item" data-mode="network">
+            <span>🌐</span> Network Routing
+        </div>
+        <div class="nav-item" data-mode="memory">
+            <span>💾</span> Memory Allocator
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="top-bar">
+            <h2 id="mode-title" style="margin: 0; font-weight: 600;">AVL Tree Simulation</h2>
+            <div class="controls" id="controls-container">
+                <!-- Dynamic controls will be injected here -->
+                <input type="text" id="node-val" placeholder="Value (e.g. 10)">
+                <button id="btn-insert">Insert</button>
+                <button id="btn-delete" class="danger">Delete</button>
+                <button id="btn-search">Search</button>
+                <button id="btn-clear" style="background:var(--border);">Clear</button>
+            </div>
+        </header>
+
+        <section class="workspace">
+            <div class="visualization-container" id="d3-container">
+                <!-- D3 tree will render here -->
+            </div>
+            
+            <aside class="metrics-panel">
+                <div class="card">
+                    <h3>Complexity Insight</h3>
+                    <div class="metric-row">
+                        <span style="color: var(--text-secondary)">Search:</span>
+                        <span id="cx-search" class="metric-val" style="font-size: 1rem;">O(log n)</span>
+                    </div>
+                    <div class="metric-row">
+                        <span style="color: var(--text-secondary)">Insert:</span>
+                        <span id="cx-insert" class="metric-val" style="font-size: 1rem;">O(log n)</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Performance Metrics</h3>
+                    <div class="metric-row">
+                        <span style="color: var(--text-secondary)">Comparisons:</span>
+                        <span id="metric-cmp" class="metric-val">0</span>
+                    </div>
+                    <div class="metric-row">
+                        <span style="color: var(--text-secondary)">Rotations:</span>
+                        <span id="metric-rot" class="metric-val">0</span>
+                    </div>
+                    <div class="metric-row">
+                        <span style="color: var(--text-secondary)">Memory:</span>
+                        <span id="metric-mem" class="metric-val">0 B</span>
+                    </div>
+                </div>
+
+                <div class="card" style="flex:1; display:flex; flex-direction:column;">
+                    <h3>Execution Logs</h3>
+                    <ul class="log-list" id="log-list">
+                        <!-- Logs will appear here -->
+                        <li style="border-left-color: #64748b;">System initialized.</li>
+                    </ul>
+                </div>
+            </aside>
+        </section>
+    </main>
+
+    <script src="js/d3_visualizer.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

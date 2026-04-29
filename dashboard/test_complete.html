@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tree Performance Dashboard - Test</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+            margin: 0;
+            padding: 2rem;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: #3b82f6;
+            margin-bottom: 2rem;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        .stat-card {
+            background: #1e293b;
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid #475569;
+        }
+        .stat-value {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #3b82f6;
+        }
+        .stat-label {
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+        .chart-container {
+            background: #1e293b;
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            border: 1px solid #475569;
+        }
+        canvas {
+            max-height: 300px;
+        }
+        .success {
+            color: #10b981;
+        }
+        .error {
+            color: #ef4444;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Tree Performance Dashboard Test</h1>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-value" id="recordCount">0</div>
+                <div class="stat-label">Total Records</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="treeTypes">0</div>
+                <div class="stat-label">Tree Types</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="datasets">0</div>
+                <div class="stat-label">Dataset Types</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="operations">0</div>
+                <div class="stat-label">Operations</div>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <h3>Execution Time vs Input Size (Line Chart)</h3>
+            <canvas id="timeChart"></canvas>
+        </div>
+
+        <div class="chart-container">
+            <h3>Tree Height Comparison</h3>
+            <canvas id="heightChart"></canvas>
+        </div>
+
+        <div class="chart-container">
+            <h3>Memory Usage</h3>
+            <canvas id="memoryChart"></canvas>
+        </div>
+
+        <div id="log" style="margin-top: 2rem; padding: 1rem; background: #1e293b; border-radius: 8px; font-family: monospace; font-size: 0.85rem;"></div>
+    </div>
+
+    <script>
+        const log = (msg, type = 'info') => {
+            const logEl = document.getElementById('log');
+            const color = type === 'success' ? '#10b981' : type === 'error' ? '#ef4444' : '#94a3b8';
+            logEl.innerHTML += `<div style="color: ${color}">[${new Date().toLocaleTimeString()}] ${msg}</div>`;
+            logEl.scrollTop = logEl.scrollHeight;
+        };
+
+        // Generate realistic benchmark data
+        function generateBenchmarkData() {
+            log('Generating benchmark data...');
+            
+            const colors = {
+                'AVL': '#3b82f6',
+                'Red-Black': '#ef4444',
+                'B-Tree': '#10b981',
+                'B+ Tree': '#f59e0b'
+            };
+
+            const treeTypes = ['AVL', 'Red-Black', 'B-Tree', 'B+ Tree'];
+            const datasetTypes = ['Random', 'Sorted', 'Reverse Sorted', 'Skewed', 'Real-world'];
+            const inputSizes = [1000, 10000, 100000];
+            const operations = ['Insert', 'Search', 'Delete', 'Range Query', 'Traversal'];
+
+            const datasetMultipliers = {
+                'AVL': { 'Random': 1.0, 'Sorted': 2.8, 'Reverse Sorted': 2.8, 'Skewed': 1.3, 'Real-world': 0.9 },
+                'Red-Black': { 'Random': 1.0, 'Sorted': 1.15, 'Reverse Sorted': 1.15, 'Skewed': 1.08, 'Real-world': 0.95 },
+                'B-Tree': { 'Random': 1.0, 'Sorted': 0.85, 'Reverse Sorted': 0.85, 'Skewed': 0.92, 'Real-world': 0.82 },
+                'B+ Tree': { 'Random': 1.0, 'Sorted': 0.82, 'Reverse Sorted': 0.82, 'Skewed': 0.9, 'Real-world': 0.78 }
+            };
+
+            const baseFactors = {
+                'AVL': { insert: 0.8, search: 0.7, memory: 24, height: 1.44 },
+                'Red-Black': { insert: 0.6, search: 0.65, memory: 24, height: 2.0 },
+                'B-Tree': { insert: 1.2, search: 1.0, memory: 40, height: 1.0 },
+                'B+ Tree': { insert: 1.5, search: 1.1, memory: 48, height: 1.0 }
+            };
+
+            const data = [];
+
+            for (let size of inputSizes) {
+                for (let dataset of datasetTypes) {
+                    for (let tree of treeTypes) {
+                        for (let operation of operations) {
+                            const f = baseFactors[tree];
+                            const mult = datasetMultipliers[tree][dataset];
+                            const height = tree === 'B-Tree' || tree === 'B+ Tree' 
+                                ? Math.max(3, Math.floor(Math.log(size) / Math.log(200))) + 1
+                                : Math.ceil(f.height * Math.log2(size + 1));
+                            
+                            let sizeFactor;
+                            switch(operation) {
+                                case 'Search': sizeFactor = Math.log2(size) / 10; break;
+                                case 'Traversal': sizeFactor = (size / 50000) * Math.log2(size) / 5; break;
+                                case 'Range Query': sizeFactor = Math.log2(size) / 15; break;
+                                default: sizeFactor = (Math.log2(size) / 8) * (1 + Math.log2(size) / 50);
+                            }
+
+                            let baseTime;
+                            switch(operation) {
+                                case 'Insert': baseTime = f.insert * sizeFactor * mult * 0.8; break;
+                                case 'Search': baseTime = f.search * sizeFactor * mult; break;
+                                case 'Delete': baseTime = f.insert * 0.9 * sizeFactor * mult * 0.9; break;
+                                case 'Range Query': baseTime = f.search * sizeFactor * mult * 0.15; break;
+                                case 'Traversal': baseTime = f.search * (size / 50000) * mult * 0.3; break;
+                                default: baseTime = 0.1;
+                            }
+
+                            const noise = 0.9 + Math.random() * 0.2;
+                            const comparisons = operation === 'Traversal' ? 0 
+                                : Math.floor(height * (1 + Math.random() * 0.3) * (size / 1000));
+                            
+                            let rot = 0, splits = 0, recolor = 0;
+                            if (operation === 'Insert') {
+                                if (tree === 'AVL') { rot = Math.floor(size * 0.15); recolor = Math.floor(size * 0.1); }
+                                else if (tree === 'Red-Black') { rot = Math.floor(size * 0.08); recolor = Math.floor(size * 0.25); }
+                                else if (tree === 'B-Tree') { splits = Math.floor(size * 0.015); }
+                                else if (tree === 'B+ Tree') { splits = Math.floor(size * 0.012); }
+                            }
+
+                            data.push({
+                                tree, operation, dataset, inputSize: size,
+                                executionTimeMs: Math.max(0.001, baseTime * noise),
+                                maxHeight: height,
+                                memoryBytes: Math.floor(size * f.memory * (0.9 + Math.random() * 0.2)),
+                                comparisons,
+                                singleRotations: rot,
+                                doubleRotations: Math.floor(rot * 0.1),
+                                recolorings: recolor,
+                                splits,
+                                rangeQueryTimeMs: operation === 'Range Query' ? baseTime * noise : 0,
+                                traversalTimeMs: operation === 'Traversal' ? baseTime * noise : 0
+                            });
+                        }
+                    }
+                }
+            }
+
+            log(`Generated ${data.length} records`, 'success');
+            return data;
+        }
+
+        // Initialize dashboard
+        const rawData = generateBenchmarkData();
+        const trees = ['AVL', 'Red-Black', 'B-Tree', 'B+ Tree'];
+        const sizes = [1000, 10000, 100000];
+
+        // Update stats
+        document.getElementById('recordCount').textContent = rawData.length.toLocaleString();
+        document.getElementById('treeTypes').textContent = trees.length;
+        document.getElementById('datasets').textContent = 5;
+        document.getElementById('operations').textContent = 5;
+
+        // Build charts
+        function buildChart(id, type, labels, datasets, yTitle) {
+            const ctx = document.getElementById(id).getContext('2d');
+            return new Chart(ctx, {
+                type: type,
+                data: { labels, datasets },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: { 
+                            beginAtZero: true,
+                            title: { display: true, text: yTitle, color: '#94a3b8' },
+                            ticks: { color: '#94a3b8' },
+                            grid: { color: 'rgba(51, 65, 85, 0.5)' }
+                        },
+                        x: { 
+                            ticks: { color: '#94a3b8' },
+                            grid: { color: 'rgba(51, 65, 85, 0.5)' }
+                        }
+                    },
+                    plugins: {
+                        legend: { labels: { color: '#94a3b8' } }
+                    }
+                }
+            });
+        }
+
+        // 1. Execution Time vs Input Size
+        const timeDatasets = trees.map(tree => ({
+            label: tree,
+            data: sizes.map(s => {
+                const rec = rawData.find(d => d.tree === tree && d.operation === 'Insert' && 
+                                           d.dataset === 'Random' && d.inputSize === s);
+                return rec ? rec.executionTimeMs : 0;
+            }),
+            borderColor: {
+                'AVL': '#3b82f6',
+                'Red-Black': '#ef4444',
+                'B-Tree': '#10b981',
+                'B+ Tree': '#f59e0b'
+            }[tree],
+            backgroundColor: 'rgba(0,0,0,0)'
+        }));
+
+        buildChart('timeChart', 'line', ['1K', '10K', '100K'], timeDatasets, 'Time (ms)');
+        log('Chart 1: Time vs Size - OK');
+
+        // 2. Tree Height
+        const heightDatasets = trees.map(tree => ({
+            label: tree,
+            data: sizes.map(s => {
+                const rec = rawData.find(d => d.tree === tree && d.operation === 'Insert' && 
+                                           d.dataset === 'Random' && d.inputSize === s);
+                return rec ? rec.maxHeight : 0;
+            }),
+            backgroundColor: {
+                'AVL': 'rgba(59, 130, 246, 0.7)',
+                'Red-Black': 'rgba(239, 68, 68, 0.7)',
+                'B-Tree': 'rgba(16, 185, 129, 0.7)',
+                'B+ Tree': 'rgba(245, 158, 11, 0.7)'
+            }[tree]
+        }));
+
+        buildChart('heightChart', 'bar', ['1K', '10K', '100K'], heightDatasets, 'Height');
+        log('Chart 2: Height - OK');
+
+        // 3. Memory Usage (10K Random)
+        const memData = trees.map(tree => {
+            const rec = rawData.find(d => d.tree === tree && d.operation === 'Insert' && 
+                                       d.dataset === 'Random' && d.inputSize === 10000);
+            return rec ? rec.memoryBytes / 1024 : 0;
+        });
+
+        buildChart('memoryChart', 'bar', trees, [{
+            data: memData,
+            backgroundColor: ['#3b82f6', '#ef4444', '#10b981', '#f59e0b']
+        }], 'KB');
+        log('Chart 3: Memory - OK');
+
+        log('✅ All charts initialized successfully!', 'success');
+    </script>
+</body>
+</html>

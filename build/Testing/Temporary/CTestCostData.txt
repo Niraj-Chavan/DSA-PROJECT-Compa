@@ -1,0 +1,15 @@
+AVLTreeTest.InsertAndBalance 12 0.000453147
+AVLTreeTest.InOrderSorted 12 0.000547042
+AVLTreeTest.DeleteAndBalance 12 0.000623339
+RedBlackTreeTest.Invariants 12 0.000534466
+RedBlackTreeTest.InOrderSorted 12 0.000590746
+BTreeTest.Invariants 12 0.00065968
+BTreeTest.InOrderSorted 12 0.000578028
+BPlusTreeTest.LeavesLinkedAndSorted 12 0.000584455
+BPlusTreeTest.InOrderSorted 12 0.000661915
+SimulationTest.FileSystemCreate 12 0.000617048
+SimulationTest.ExpressionTreeEvaluation 12 0.000581788
+SimulationTest.MemoryAllocatorBestFit 12 0.000589456
+SimulationTest.NetworkRoutingShortestPath 12 0.000458651
+SimulationTest.SearchEngineIndex 9 0.000628473
+---

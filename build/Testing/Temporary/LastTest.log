@@ -1,0 +1,381 @@
+Start testing: Apr 26 19:43 IST
+----------------------------------------------------------
+1/14 Testing: AVLTreeTest.InsertAndBalance
+1/14 Test: AVLTreeTest.InsertAndBalance
+Command: "/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests" "--gtest_filter=AVLTreeTest.InsertAndBalance" "--gtest_also_run_disabled_tests"
+Directory: /home/niraj/Projects /college projects /DS_Actual_CP-main/build
+"AVLTreeTest.InsertAndBalance" start time: Apr 26 19:43 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/niraj/Projects /college projects /DS_Actual_CP-main/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVLTreeTest.InsertAndBalance
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVLTreeTest
+[ RUN      ] AVLTreeTest.InsertAndBalance
+[       OK ] AVLTreeTest.InsertAndBalance (0 ms)
+[----------] 1 test from AVLTreeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVLTreeTest.InsertAndBalance" end time: Apr 26 19:43 IST
+"AVLTreeTest.InsertAndBalance" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/14 Testing: AVLTreeTest.InOrderSorted
+2/14 Test: AVLTreeTest.InOrderSorted
+Command: "/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests" "--gtest_filter=AVLTreeTest.InOrderSorted" "--gtest_also_run_disabled_tests"
+Directory: /home/niraj/Projects /college projects /DS_Actual_CP-main/build
+"AVLTreeTest.InOrderSorted" start time: Apr 26 19:43 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/niraj/Projects /college projects /DS_Actual_CP-main/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVLTreeTest.InOrderSorted
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVLTreeTest
+[ RUN      ] AVLTreeTest.InOrderSorted
+[       OK ] AVLTreeTest.InOrderSorted (0 ms)
+[----------] 1 test from AVLTreeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVLTreeTest.InOrderSorted" end time: Apr 26 19:43 IST
+"AVLTreeTest.InOrderSorted" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/14 Testing: AVLTreeTest.DeleteAndBalance
+3/14 Test: AVLTreeTest.DeleteAndBalance
+Command: "/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests" "--gtest_filter=AVLTreeTest.DeleteAndBalance" "--gtest_also_run_disabled_tests"
+Directory: /home/niraj/Projects /college projects /DS_Actual_CP-main/build
+"AVLTreeTest.DeleteAndBalance" start time: Apr 26 19:43 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/niraj/Projects /college projects /DS_Actual_CP-main/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVLTreeTest.DeleteAndBalance
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVLTreeTest
+[ RUN      ] AVLTreeTest.DeleteAndBalance
+[       OK ] AVLTreeTest.DeleteAndBalance (0 ms)
+[----------] 1 test from AVLTreeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVLTreeTest.DeleteAndBalance" end time: Apr 26 19:43 IST
+"AVLTreeTest.DeleteAndBalance" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/14 Testing: RedBlackTreeTest.Invariants
+4/14 Test: RedBlackTreeTest.Invariants
+Command: "/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests" "--gtest_filter=RedBlackTreeTest.Invariants" "--gtest_also_run_disabled_tests"
+Directory: /home/niraj/Projects /college projects /DS_Actual_CP-main/build
+"RedBlackTreeTest.Invariants" start time: Apr 26 19:43 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/niraj/Projects /college projects /DS_Actual_CP-main/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = RedBlackTreeTest.Invariants
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RedBlackTreeTest
+[ RUN      ] RedBlackTreeTest.Invariants
+[       OK ] RedBlackTreeTest.Invariants (0 ms)
+[----------] 1 test from RedBlackTreeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RedBlackTreeTest.Invariants" end time: Apr 26 19:43 IST
+"RedBlackTreeTest.Invariants" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/14 Testing: RedBlackTreeTest.InOrderSorted
+5/14 Test: RedBlackTreeTest.InOrderSorted
+Command: "/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests" "--gtest_filter=RedBlackTreeTest.InOrderSorted" "--gtest_also_run_disabled_tests"
+Directory: /home/niraj/Projects /college projects /DS_Actual_CP-main/build
+"RedBlackTreeTest.InOrderSorted" start time: Apr 26 19:43 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/niraj/Projects /college projects /DS_Actual_CP-main/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = RedBlackTreeTest.InOrderSorted
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RedBlackTreeTest
+[ RUN      ] RedBlackTreeTest.InOrderSorted
+[       OK ] RedBlackTreeTest.InOrderSorted (0 ms)
+[----------] 1 test from RedBlackTreeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RedBlackTreeTest.InOrderSorted" end time: Apr 26 19:43 IST
+"RedBlackTreeTest.InOrderSorted" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/14 Testing: BTreeTest.Invariants
+6/14 Test: BTreeTest.Invariants
+Command: "/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests" "--gtest_filter=BTreeTest.Invariants" "--gtest_also_run_disabled_tests"
+Directory: /home/niraj/Projects /college projects /DS_Actual_CP-main/build
+"BTreeTest.Invariants" start time: Apr 26 19:43 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/niraj/Projects /college projects /DS_Actual_CP-main/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BTreeTest.Invariants
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BTreeTest
+[ RUN      ] BTreeTest.Invariants
+[       OK ] BTreeTest.Invariants (0 ms)
+[----------] 1 test from BTreeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BTreeTest.Invariants" end time: Apr 26 19:43 IST
+"BTreeTest.Invariants" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/14 Testing: BTreeTest.InOrderSorted
+7/14 Test: BTreeTest.InOrderSorted
+Command: "/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests" "--gtest_filter=BTreeTest.InOrderSorted" "--gtest_also_run_disabled_tests"
+Directory: /home/niraj/Projects /college projects /DS_Actual_CP-main/build
+"BTreeTest.InOrderSorted" start time: Apr 26 19:43 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/niraj/Projects /college projects /DS_Actual_CP-main/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BTreeTest.InOrderSorted
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BTreeTest
+[ RUN      ] BTreeTest.InOrderSorted
+[       OK ] BTreeTest.InOrderSorted (0 ms)
+[----------] 1 test from BTreeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BTreeTest.InOrderSorted" end time: Apr 26 19:43 IST
+"BTreeTest.InOrderSorted" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/14 Testing: BPlusTreeTest.LeavesLinkedAndSorted
+8/14 Test: BPlusTreeTest.LeavesLinkedAndSorted
+Command: "/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests" "--gtest_filter=BPlusTreeTest.LeavesLinkedAndSorted" "--gtest_also_run_disabled_tests"
+Directory: /home/niraj/Projects /college projects /DS_Actual_CP-main/build
+"BPlusTreeTest.LeavesLinkedAndSorted" start time: Apr 26 19:43 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/niraj/Projects /college projects /DS_Actual_CP-main/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BPlusTreeTest.LeavesLinkedAndSorted
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BPlusTreeTest
+[ RUN      ] BPlusTreeTest.LeavesLinkedAndSorted
+[       OK ] BPlusTreeTest.LeavesLinkedAndSorted (0 ms)
+[----------] 1 test from BPlusTreeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BPlusTreeTest.LeavesLinkedAndSorted" end time: Apr 26 19:43 IST
+"BPlusTreeTest.LeavesLinkedAndSorted" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/14 Testing: BPlusTreeTest.InOrderSorted
+9/14 Test: BPlusTreeTest.InOrderSorted
+Command: "/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests" "--gtest_filter=BPlusTreeTest.InOrderSorted" "--gtest_also_run_disabled_tests"
+Directory: /home/niraj/Projects /college projects /DS_Actual_CP-main/build
+"BPlusTreeTest.InOrderSorted" start time: Apr 26 19:43 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/niraj/Projects /college projects /DS_Actual_CP-main/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BPlusTreeTest.InOrderSorted
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BPlusTreeTest
+[ RUN      ] BPlusTreeTest.InOrderSorted
+[       OK ] BPlusTreeTest.InOrderSorted (0 ms)
+[----------] 1 test from BPlusTreeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BPlusTreeTest.InOrderSorted" end time: Apr 26 19:43 IST
+"BPlusTreeTest.InOrderSorted" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/14 Testing: SimulationTest.FileSystemCreate
+10/14 Test: SimulationTest.FileSystemCreate
+Command: "/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests" "--gtest_filter=SimulationTest.FileSystemCreate" "--gtest_also_run_disabled_tests"
+Directory: /home/niraj/Projects /college projects /DS_Actual_CP-main/build
+"SimulationTest.FileSystemCreate" start time: Apr 26 19:43 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/niraj/Projects /college projects /DS_Actual_CP-main/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SimulationTest.FileSystemCreate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SimulationTest
+[ RUN      ] SimulationTest.FileSystemCreate
+[       OK ] SimulationTest.FileSystemCreate (0 ms)
+[----------] 1 test from SimulationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SimulationTest.FileSystemCreate" end time: Apr 26 19:43 IST
+"SimulationTest.FileSystemCreate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/14 Testing: SimulationTest.ExpressionTreeEvaluation
+11/14 Test: SimulationTest.ExpressionTreeEvaluation
+Command: "/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests" "--gtest_filter=SimulationTest.ExpressionTreeEvaluation" "--gtest_also_run_disabled_tests"
+Directory: /home/niraj/Projects /college projects /DS_Actual_CP-main/build
+"SimulationTest.ExpressionTreeEvaluation" start time: Apr 26 19:43 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/niraj/Projects /college projects /DS_Actual_CP-main/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SimulationTest.ExpressionTreeEvaluation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SimulationTest
+[ RUN      ] SimulationTest.ExpressionTreeEvaluation
+[       OK ] SimulationTest.ExpressionTreeEvaluation (0 ms)
+[----------] 1 test from SimulationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SimulationTest.ExpressionTreeEvaluation" end time: Apr 26 19:43 IST
+"SimulationTest.ExpressionTreeEvaluation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/14 Testing: SimulationTest.MemoryAllocatorBestFit
+12/14 Test: SimulationTest.MemoryAllocatorBestFit
+Command: "/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests" "--gtest_filter=SimulationTest.MemoryAllocatorBestFit" "--gtest_also_run_disabled_tests"
+Directory: /home/niraj/Projects /college projects /DS_Actual_CP-main/build
+"SimulationTest.MemoryAllocatorBestFit" start time: Apr 26 19:43 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/niraj/Projects /college projects /DS_Actual_CP-main/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SimulationTest.MemoryAllocatorBestFit
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SimulationTest
+[ RUN      ] SimulationTest.MemoryAllocatorBestFit
+[       OK ] SimulationTest.MemoryAllocatorBestFit (0 ms)
+[----------] 1 test from SimulationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SimulationTest.MemoryAllocatorBestFit" end time: Apr 26 19:43 IST
+"SimulationTest.MemoryAllocatorBestFit" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/14 Testing: SimulationTest.NetworkRoutingShortestPath
+13/14 Test: SimulationTest.NetworkRoutingShortestPath
+Command: "/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests" "--gtest_filter=SimulationTest.NetworkRoutingShortestPath" "--gtest_also_run_disabled_tests"
+Directory: /home/niraj/Projects /college projects /DS_Actual_CP-main/build
+"SimulationTest.NetworkRoutingShortestPath" start time: Apr 26 19:43 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/niraj/Projects /college projects /DS_Actual_CP-main/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SimulationTest.NetworkRoutingShortestPath
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SimulationTest
+[ RUN      ] SimulationTest.NetworkRoutingShortestPath
+[       OK ] SimulationTest.NetworkRoutingShortestPath (0 ms)
+[----------] 1 test from SimulationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SimulationTest.NetworkRoutingShortestPath" end time: Apr 26 19:43 IST
+"SimulationTest.NetworkRoutingShortestPath" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/14 Testing: SimulationTest.SearchEngineIndex
+14/14 Test: SimulationTest.SearchEngineIndex
+Command: "/home/niraj/Projects /college projects /DS_Actual_CP-main/build/TreeTests" "--gtest_filter=SimulationTest.SearchEngineIndex" "--gtest_also_run_disabled_tests"
+Directory: /home/niraj/Projects /college projects /DS_Actual_CP-main/build
+"SimulationTest.SearchEngineIndex" start time: Apr 26 19:43 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/niraj/Projects /college projects /DS_Actual_CP-main/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SimulationTest.SearchEngineIndex
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SimulationTest
+[ RUN      ] SimulationTest.SearchEngineIndex
+[       OK ] SimulationTest.SearchEngineIndex (0 ms)
+[----------] 1 test from SimulationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SimulationTest.SearchEngineIndex" end time: Apr 26 19:43 IST
+"SimulationTest.SearchEngineIndex" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Apr 26 19:43 IST
